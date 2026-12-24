@@ -26,6 +26,10 @@ Egy skill, a `beat-saber-quest-mod-maker`:
 
 Maga a plugin semmit nem futtat, nem küld el és nem tölt le: sima szöveg. A skill jegyzetei viszont azt mondják Claude-nak, hogy ha egy modon dolgozol vele, olyan eszközöket használjon, amik már megvannak neked: `git`, a GitHub CLI (`gh`) a CI eredmények olvasásához, GitHub Actions a buildhez, és a te ModsBeforeFriday / ADB logjaid. Claude szokásos engedélykérései érvényesek. Nincs benne hitelesítő adat, és a skillben megnevezett dokumentációs, sablon- és listaoldalakon kívül más link sincs.
 
+## Adatvédelem
+
+A plugin nem gyűjt, nem tárol és nem küld el semmilyen adatot. Sima szöveg, és magától semmit nem futtat. A Claude-dal folytatott beszélgetéseidet az Anthropic saját feltételei és adatvédelmi szabályzata kezeli, nem ez a plugin.
+
 ## Nem hivatalos
 
 Nem hivatalos közösségi projekt. A Beat Saber, a Meta Quest és a többi említett név a saját tulajdonosaik védjegye. A plugin nem áll kapcsolatban a Beat Games-szel, a Metával vagy az Anthropickal, és nem is támogatják.

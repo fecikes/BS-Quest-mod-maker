@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.1.5] - 2026-12-24
+
+### Added
+- `displayName`, `supportUrl`, `documentationUrl` and `privacyPolicyUrl` in plugin.json.
+- README "Privacy" section.
+
 ## [0.1.4] - 2026-12-24
 
 ### Changed

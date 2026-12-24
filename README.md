@@ -26,6 +26,10 @@ One skill, `beat-saber-quest-mod-maker`:
 
 The plugin itself runs nothing, sends nothing and fetches nothing: it is plain text. The skill's notes do tell Claude, when you ask it to work on a mod, to use tools you already have: `git`, the GitHub CLI (`gh`) to read CI results, GitHub Actions to build, and the ModsBeforeFriday / ADB logs you provide. Claude's normal permission prompts apply. It contains no credentials and no links other than the documentation, template and listing pages named in the skill.
 
+## Privacy
+
+The plugin collects, stores and sends no data. It is plain text, and nothing in it runs by itself. Your conversations with Claude are handled under Anthropic's own terms and privacy policy, not by this plugin.
+
 ## Not affiliated
 
 Unofficial community project. Beat Saber, Meta Quest and the other names mentioned are trademarks of their respective owners. This plugin is not affiliated with, endorsed by or sponsored by Beat Games, Meta or Anthropic.
