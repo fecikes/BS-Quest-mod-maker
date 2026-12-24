@@ -1,0 +1,10 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+
+## [0.1.0] - 2026-12-24
+
+### Added
+- Credits to the Lauriethefish and Metalit community templates (README and skill).
+- Plugin name `bs-quest-mod-maker` (BS = Beat Saber, the game).
+- `beat-saber-quest-mod-maker` skill: repo layout, starting from a skeleton repo, workflow, CI details, publishing, C++/cordl gotchas, game API facts (1.40.8), BSML/UI notes, headset debugging. Facts are labelled with the game version they were checked on; unconfirmed items are marked UNVERIFIED.

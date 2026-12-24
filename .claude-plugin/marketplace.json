@@ -1,0 +1,15 @@
+{
+  "name": "bs-quest-mod-maker",
+  "description": "Beat Saber (the game) modding notes for Quest, for Claude Code.",
+  "owner": {
+    "name": "fecikes"
+  },
+  "plugins": [
+    {
+      "name": "bs-quest-mod-maker",
+      "source": "./",
+      "description": "Beat Saber (the game) modding notes for Quest: field notes for writing, porting and debugging Beat Saber Quest (1.40.x, ModsBeforeFriday) C++ mods. Text only, no scripts or hooks.",
+      "category": "gamedev"
+    }
+  ]
+}

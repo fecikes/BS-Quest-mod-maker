@@ -1,0 +1,19 @@
+{
+  "name": "bs-quest-mod-maker",
+  "description": "Beat Saber (the game) modding notes for Quest: field notes for writing, porting and debugging Beat Saber Quest (1.40.x, ModsBeforeFriday) C++ mods: repo layout, CI builds via GitHub Actions, il2cpp hooks, BSML UI, publishing. Text only, no scripts or hooks.",
+  "version": "0.1.0",
+  "author": {
+    "name": "fecikes"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/fecikes/BS-Quest-mod-maker",
+  "repository": "https://github.com/fecikes/BS-Quest-mod-maker",
+  "keywords": [
+    "beat-saber",
+    "quest",
+    "modding",
+    "cpp",
+    "modsbeforefriday",
+    "qmod"
+  ]
+}
