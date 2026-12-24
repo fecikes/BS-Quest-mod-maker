@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.1.3] - 2026-12-24
+
+### Changed
+- New hand-drawn plugin icon.
+
 ## [0.1.2] - 2026-12-24
 
 ### Added
