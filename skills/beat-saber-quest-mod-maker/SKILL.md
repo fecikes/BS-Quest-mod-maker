@@ -17,7 +17,7 @@ General field notes for writing, porting and debugging C++ mods for Beat Saber o
 - Version bumps go in `mod.template.json`, `qpm.json` and `qpm.shared.json` together. Validate the JSON with python afterwards.
 
 ## Starting a new mod: the skeleton repo
-- Never start from an empty folder. Start from the skeleton repo: a minimal, working hello-world mod with the CI already set up. Skeleton repo URL: TODO_SKELETON_REPO_URL (the plugin author fills this in; if it still reads TODO, ask the user which working mod repo to copy instead).
+- Never start from an empty folder. Start from the skeleton repo: a minimal, working hello-world mod with the CI already set up: https://github.com/fecikes/BS-Quest-mod-skeleton (a GitHub template repo for the "Use this template" button, set up for game version 1.40.8; its README has the rename table). Its CI build passes (the `.qmod` artifact is produced); UNVERIFIED: that the hello line shows up in the log on a headset, so confirm that on the first install. If the skeleton does not fit the target game version, ask the user which working mod repo to copy instead.
 - Copy it into a new repo and rename it everywhere (see "Renaming a mod" below).
 - Community templates exist too, made by well-known members of the Quest modding community, and they are a fine start (credit where it is due):
   - `Lauriethefish/quest-mod-template`: the one the BSMG wiki's Quest modding intro uses, generated with `qpm templatr --git https://github.com/Lauriethefish/quest-mod-template.git <destination>`. Lauriethefish is also the author of ModsBeforeFriday, the installer these mods target.

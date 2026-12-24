@@ -10,7 +10,7 @@ A Claude plugin with field notes for writing, porting and debugging **mods for t
 
 One skill, `beat-saber-quest-mod-maker`:
 - how a Quest mod repo is put together and what each file is for,
-- starting from a skeleton repo (hello-world first, then features phase by phase),
+- starting from the [skeleton repo](https://github.com/fecikes/BS-Quest-mod-skeleton) (hello-world first, then features phase by phase),
 - the GitHub Actions workflow (no local NDK build needed) and its gotchas,
 - publishing a mod (clean repo, release, mods.bsquest.xyz),
 - il2cpp / cordl / hook gotchas, BSML UI notes, game API facts checked on 1.40.8,

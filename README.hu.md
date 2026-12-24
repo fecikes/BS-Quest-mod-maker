@@ -10,7 +10,7 @@ Claude plugin tapasztalati jegyzetekkel **a Beat Saber játék Questes moddjaiho
 
 Egy skill, a `beat-saber-quest-mod-maker`:
 - hogyan épül fel egy Quest mod repó és melyik fájl mire való,
-- indulás váz repóból (először hello-world, aztán funkciók fázisonként),
+- indulás a [váz repóból](https://github.com/fecikes/BS-Quest-mod-skeleton) (először hello-world, aztán funkciók fázisonként),
 - a GitHub Actions workflow (nem kell helyi NDK build) és a buktatói,
 - mod publikálása (tiszta repó, release, mods.bsquest.xyz),
 - il2cpp / cordl / hook buktatók, BSML UI jegyzetek, az 1.40.8-on ellenőrzött játék-API tények,
