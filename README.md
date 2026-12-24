@@ -22,6 +22,14 @@ One skill, `beat-saber-quest-mod-maker`:
 - **Made with AI help.** The notes were written with Claude from real mod projects and checked by building the mods in CI and testing them on a Quest.
 - **Not official.** These are experience notes. Facts name the game version they were checked on; items that were not confirmed are marked UNVERIFIED. Re-check a fact if the game has been updated.
 
+## What it runs
+
+The plugin itself runs nothing, sends nothing and fetches nothing: it is plain text. The skill's notes do tell Claude, when you ask it to work on a mod, to use tools you already have: `git`, the GitHub CLI (`gh`) to read CI results, GitHub Actions to build, and the ModsBeforeFriday / ADB logs you provide. Claude's normal permission prompts apply. It contains no credentials and no links other than the documentation, template and listing pages named in the skill.
+
+## Not affiliated
+
+Unofficial community project. Beat Saber, Meta Quest and the other names mentioned are trademarks of their respective owners. This plugin is not affiliated with, endorsed by or sponsored by Beat Games, Meta or Anthropic.
+
 ## Install
 
 ```

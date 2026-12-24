@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.1.2] - 2026-12-24
+
+### Added
+- Plugin icon.
+- README sections: what the plugin runs, and a not-affiliated notice.
+
 ## [0.1.1] - 2026-12-24
 
 ### Changed

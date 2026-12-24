@@ -22,6 +22,14 @@ Egy skill, a `beat-saber-quest-mod-maker`:
 - **MI-segítséggel készült.** A jegyzetek Claude-dal készültek valódi mod projektekből, a modokat CI-ben építettük és Questen teszteltük.
 - **Nem hivatalos.** Tapasztalati jegyzetek. A tények megnevezik, melyik játékverzión ellenőriztük őket, a nem megerősített dolgok UNVERIFIED jelölést kaptak. Ha a játék frissült, ellenőrizd újra a tényeket.
 
+## Mit futtat
+
+Maga a plugin semmit nem futtat, nem küld el és nem tölt le: sima szöveg. A skill jegyzetei viszont azt mondják Claude-nak, hogy ha egy modon dolgozol vele, olyan eszközöket használjon, amik már megvannak neked: `git`, a GitHub CLI (`gh`) a CI eredmények olvasásához, GitHub Actions a buildhez, és a te ModsBeforeFriday / ADB logjaid. Claude szokásos engedélykérései érvényesek. Nincs benne hitelesítő adat, és a skillben megnevezett dokumentációs, sablon- és listaoldalakon kívül más link sincs.
+
+## Nem hivatalos
+
+Nem hivatalos közösségi projekt. A Beat Saber, a Meta Quest és a többi említett név a saját tulajdonosaik védjegye. A plugin nem áll kapcsolatban a Beat Games-szel, a Metával vagy az Anthropickal, és nem is támogatják.
+
 ## Telepítés
 
 ```
