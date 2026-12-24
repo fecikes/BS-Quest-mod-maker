@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.1.4] - 2026-12-24
+
+### Changed
+- Re-encoded the icon losslessly (identical pixels, smaller file) after an automated scan flagged a false positive in its compressed bytes.
+
 ## [0.1.3] - 2026-12-24
 
 ### Changed
