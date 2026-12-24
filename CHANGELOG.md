@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.1.1] - 2026-12-24
+
+### Changed
+- The skill now points to the skeleton repo (fecikes/BS-Quest-mod-skeleton) instead of a placeholder.
+
 ## [0.1.0] - 2026-12-24
 
 ### Added
